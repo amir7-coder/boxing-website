@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <!DOCTYPE html>
+
+    <html class="dark" lang="en">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap"
+            rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet" />
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <script id="tailwind-config">
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "primary-fixed-dim": "#ffb3b1",
+                            "on-surface-variant": "#e4bebc",
+                            "tertiary-container": "#909191",
+                            "on-secondary-fixed-variant": "#474746",
+                            "surface-container": "#1f2020",
+                            "on-error-container": "#ffdad6",
+                            "on-tertiary-fixed-variant": "#454747",
+                            "surface-bright": "#393939",
+                            "outline": "#ab8987",
+                            "on-secondary-fixed": "#1c1b1b",
+                            "on-tertiary": "#2f3131",
+                            "error": "#ffb4ab",
+                            "tertiary-fixed-dim": "#c6c6c7",
+                            "tertiary": "#c6c6c7",
+                            "on-primary-fixed-variant": "#92001c",
+                            "background": "#131313",
+                            "primary": "#ffb3b1",
+                            "secondary": "#c8c6c5",
+                            "primary-container": "#ff535b",
+                            "surface": "#131313",
+                            "surface-dim": "#131313",
+                            "surface-container-low": "#1b1c1c",
+                            "tertiary-fixed": "#e2e2e2",
+                            "on-primary-container": "#5b000e",
+                            "on-background": "#e4e2e1",
+                            "on-primary-fixed": "#410007",
+                            "secondary-fixed-dim": "#c8c6c5",
+                            "surface-container-high": "#2a2a2a",
+                            "inverse-primary": "#bb152c",
+                            "on-primary": "#680011",
+                            "surface-variant": "#353535",
+                            "secondary-container": "#474746",
+                            "inverse-on-surface": "#303030",
+                            "surface-container-lowest": "#0e0e0e",
+                            "primary-fixed": "#ffdad8",
+                            "outline-variant": "#5b403f",
+                            "on-surface": "#e4e2e1",
+                            "on-error": "#690005",
+                            "inverse-surface": "#e4e2e1",
+                            "surface-container-highest": "#353535",
+                            "on-secondary-container": "#b7b5b4",
+                            "on-tertiary-container": "#282a2a",
+                            "error-container": "#93000a",
+                            "on-tertiary-fixed": "#1a1c1c",
+                            "surface-tint": "#ffb3b1",
+                            "on-secondary": "#313030",
+                            "secondary-fixed": "#e5e2e1"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "unit": "8px",
+                            "gutter": "24px",
+                            "container-max": "1200px",
+                            "margin": "32px"
+                        },
+                        "fontFamily": {
+                            "headline-md": ["Lexend"],
+                            "headline-xl": ["Lexend"],
+                            "body-lg": ["Inter"],
+                            "headline-lg": ["Lexend"],
+                            "body-md": ["Inter"],
+                            "label-bold": ["Lexend"]
+                        },
+                        "fontSize": {
+                            "headline-md": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                            "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "label-bold": ["14px", { "lineHeight": "1.2", "fontWeight": "600" }]
+                        }
+                    },
+                },
+            }
+        </script>
+        <style>
+            .material-symbols-outlined {
+                font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+            }
+
+            .grain-overlay {
+                background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuApjoW9zlwlznhVnnNBLdOn0A94CcEu-681S2-i3DoQdfGDSdfwUR0a-K1mKWTnK31NQEt05y6r5C80Vt_FGkQzdJ6GVZbQ66VMS5946_DaeYt1QFRvkOdyW17YLcYpsYOoGBR7Q55iSvmEnB1bE4adJvkZTsIK_D62LedOXZ6EsUTkxYzO1Gs1f9lb2E2qx4x2Tm9ft5JUXDr2c5sXD7GwPdSyAVVW8c1fQ5-hDVcDfDrV7byHyLnCHsKUNlZdMzYBL5iecdM1EEdq);
+                opacity: 0.05
+            }
+        </style>
+        <style>
+            body {
+                min-height: max(884px, 100dvh);
+            }
+        </style>
+    </head>
+
+    <body class="bg-background text-on-background font-body-md min-h-screen pb-24 overflow-x-hidden">
+        <!-- Top Navigation -->
+        <nav
+            class="sticky top-0 z-50 bg-[#1A1A1A] border-b border-zinc-800 px-4 h-16 flex justify-between items-center w-full">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-[#E63946]">arrow_back</span>
+                <h1
+                    class="font-headline-md text-label-bold font-black uppercase tracking-tighter text-[#E63946] italic">
+                    ELITE BOXING</h1>
+            </div>
+            <div class="w-8 h-8 rounded-full overflow-hidden border border-[#E63946]">
+                <img alt="User profile photo" class="w-full h-full object-cover"
+                    data-alt="close-up of a professional boxer with intense focus, sweat on brow, in a dark gym setting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2LyQXtWQowgK4fVggfjl5FeVKKP64QD5SAE2G02MVOp9gUAyvcG4DGwEMWzwnXKnL2uwZ5JJ8EDwLlpCzTThpztr8CKUBOV0F82d6TMT__2MEVxuaS8z3-aLk1hSSBxnSJ78D-A1D-KOqWcoakrHehlURhTBKjqc56KWaO6GnrF5qe2BDquTdcStqYUb69jdQbQOA-y_uONywJJuyO0uDlFZQWlYK5pbCmN1rF9Rk6w36zDq0gNVh6tXEO1ogycTrmvlpzeJb3lA2" />
+            </div>
+        </nav>
+        <main class="max-w-container-max mx-auto px-4 py-8 space-y-12">
+            <!-- Hero Section -->
+            <header
+                class="relative rounded-lg overflow-hidden h-[400px] flex flex-col justify-end p-8 border border-zinc-800">
+                <div class="absolute inset-0 z-0">
+                    <img alt="Boxer throwing a jab" class="w-full h-full object-cover brightness-50"
+                        data-alt="A professional boxer throwing a sharp lead jab towards the camera in a dark, atmospheric boxing gym with moody lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb9Jlu_bnbyaQuAS0jVNkMGSyBlSSf7jze27g080r96OOwXes-W6rKbghfHW2GutltnXxulcX7nqG2YfEEUSXdPFoKBZv-h5WW153j0DsBn7QWm-jm5ZHZsK996-VkOtA5EtsLjGZWtdvNLo_v4xBgBD7yXzP_rP28dRZUud5GCYlWVd9LiLyFScnr5ScwfDhioysBu4JFck9M8TXbjNIuHf59eMwDlCvt7HAxYUI1WI_iWyyIJzdEJyLt6hZ7s8ZzK2R6QnLOCByG" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A] via-transparent to-transparent"></div>
+                </div>
+                <div class="relative z-10 space-y-2">
+                    <div class="flex gap-2 mb-4">
+                        <span
+                            class="px-3 py-1 bg-[#E63946]/20 border border-[#E63946] text-[#E63946] text-xs font-bold rounded-full uppercase">Module
+                            2</span>
+                        <span class="px-3 py-1 bg-zinc-800 text-zinc-300 text-xs font-bold rounded-full uppercase">15
+                            Minutes</span>
+                    </div>
+                    <h2 class="font-headline-lg text-white uppercase italic leading-none">Straight Punches: <br /><span
+                            class="text-[#E63946]">Jab and Cross</span></h2>
+                    <p class="text-zinc-400 font-body-lg max-w-2xl">The foundation of every champion. Master the speed
+                        of the jab and the devastating power of the cross through technical precision.</p>
+                </div>
+            </header>
+            <!-- Bento Grid: Theory & Technique -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Theory Section -->
+                <section
+                    class="md:col-span-7 bg-[#2D2D2D] rounded-lg p-8 relative overflow-hidden border border-zinc-800">
+                    <div class="grain-overlay absolute inset-0 pointer-events-none"></div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="material-symbols-outlined text-[#E63946]">psychology</span>
+                        <h3 class="font-headline-md text-white uppercase text-label-bold">Theory &amp; Biomechanics</h3>
+                    </div>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center border border-zinc-700">
+                                <span class="material-symbols-outlined text-[#E63946]">straighten</span>
+                            </div>
+                            <div>
+                                <h4 class="font-label-bold text-white uppercase mb-1">Distance Control</h4>
+                                <p class="text-zinc-400">The jab acts as your measuring stick. Maintain a distance where
+                                    your lead hand can touch the opponent's forehead with a slight bend in the elbow.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center border border-zinc-700">
+                                <span class="material-symbols-outlined text-[#E63946]">fitness_center</span>
+                            </div>
+                            <div>
+                                <h4 class="font-label-bold text-white uppercase mb-1">Weight Transfer</h4>
+                                <p class="text-zinc-400">Power doesn't come from the arm; it comes from the ground.
+                                    Shift your weight from the back foot to the front during the cross to generate
+                                    maximum torque.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Coach's Tip -->
+                <section
+                    class="md:col-span-5 bg-[#E63946] rounded-lg p-8 flex flex-col justify-between text-white border border-[#E63946]">
+                    <div>
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="material-symbols-outlined">verified</span>
+                            <h3 class="font-headline-md uppercase text-label-bold">Coach's Pro Tip</h3>
+                        </div>
+                        <p class="font-headline-md italic leading-tight">"Your jab is the probe; your cross is the
+                            payload. Never throw the cross without the jab setting the range first."</p>
+                    </div>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-14 h-14 rounded-full border-2 border-white overflow-hidden">
+                            <img alt="Coach portrait" class="w-full h-full object-cover"
+                                data-alt="close-up portrait of a grizzled, experienced boxing coach with a whistle around his neck and intense eyes"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzrJ4_ArCHTABXGcvEUc-Mc_JfFt28vqfB3tP4rL-qkdFcCa9sUbF633oZi2csRjFyENFVIJZyuojdj_ViqiHmFEAdOoD2F0moadrrPZtOldQiOTE8whhs2LRpmUoI0_E9NbcIUE6lhfPt6x1bjByK0t-_VcoN19ZCjL6ZVF8yjb4Pu1p1IuV8iXxkiEgMqDGPvPPsV3Lpv9hgVKmBcNkcUWaOXvpnAR-2bRgovqW1hgEPQU9jrHJnU44OBeTS9zbNx1FX6mBiz5ai" />
+                        </div>
+                        <div>
+                            <p class="font-bold uppercase text-sm">Coach Miller</p>
+                            <p class="text-white/80 text-xs uppercase">Former Heavyweight Champion</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <!-- Technique Steps: Asymmetric Layout -->
+            <section class="space-y-8">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[#E63946]">list_alt</span>
+                    <h3 class="font-headline-md text-white uppercase">The Technique Steps</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Step 1 -->
+                    <div class="group space-y-4">
+                        <div
+                            class="aspect-square rounded-lg overflow-hidden border border-zinc-800 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Punch Rotation" class="w-full h-full object-cover"
+                                data-alt="Extreme close up of a boxing glove rotating 90 degrees mid-air to land with the two big knuckles"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB21VxUC1QJNUUOW3kZ1-Y8T41cbGQxMRE9Gg7bp4BbpmX9tqeH1D2XV2FhYU3nO2b3hmVsnIBmROYVndAvRPKtYhES7Jd8UG9JRaiPxxtEN54ZVloiTjmdbq5VYXvxNnWCF3b2ZDMZmZxBaNX78mJVKGXEKfn2CbdFdlijjSiXDZFHPdQOTlMT-6PMRUDbgeOPycAip9RwVuD6UuQMpA1EY5zuzkm-FcCfqKDE-uCQCjGpCU9Cf8PuM_sD3AjYixFUCfNUQPAG6HK-" />
+                        </div>
+                        <div class="space-y-2">
+                            <span class="text-4xl font-black text-[#E63946]/20">01</span>
+                            <h4 class="font-headline-md text-white uppercase text-label-bold">Punch Rotation</h4>
+                            <p class="text-zinc-400">Turn your palm down at the end of the extension. Landing with your
+                                top two knuckles ensures structural integrity and force transmission.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="group space-y-4 mt-8 md:mt-16">
+                        <div
+                            class="aspect-square rounded-lg overflow-hidden border border-zinc-800 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Footwork" class="w-full h-full object-cover"
+                                data-alt="close-up of a boxer's feet in professional boxing shoes, pivoting on the ball of the rear foot"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUQwHOKRZBJHGG_XQJHd_iD45VlUqOPDSdIpdU08QrGXs-IZOOD_cQUGR3dsSlRpFXi_8zo0k53OsWCvIzc2Hvqve_5gzq0KituOiD7OqzmbpqBv2BBnFN186NIkO8cBK1QlnKh_2R60U_oa30R4FDGDNlENAPlJqnjzFZHaY6gO1fTpuPiVDJIHYsfz5Ajt2oBl5Q7oAe-Kb6bqUuHWFnV8d524siDLg9LYZjA8mfQ1xfJEzFNRNmCc9L2E5xenSeRYFHJuPcpFel" />
+                        </div>
+                        <div class="space-y-2">
+                            <span class="text-4xl font-black text-[#E63946]/20">02</span>
+                            <h4 class="font-headline-md text-white uppercase text-label-bold">The Pivot</h4>
+                            <p class="text-zinc-400">Squash the bug. Rotate your rear foot like you're putting out a
+                                cigarette to engage your hips and core in the power delivery of the cross.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="group space-y-4">
+                        <div
+                            class="aspect-square rounded-lg overflow-hidden border border-zinc-800 grayscale group-hover:grayscale-0 transition-all duration-500">
+                            <img alt="Shoulder Defense" class="w-full h-full object-cover"
+                                data-alt="low angle view of a boxer tucked in tight, shoulder protecting the chin while throwing a punch"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiA3h1KZn_IVftBzqCUbs6h8k_Th70ClLItNPKZHDgk7Xk1Xj8OiJ5T6-FMgO9aAtSsLb97cx71Knvil9MXm389EwUWuijoWdzTJjfLz0zejigQWHzXWr3W43OvmjYiz8tsBleQM3ZGyjdaDy7MrWfNZUK-wbe18CXFdM9xPMm8NJVaRazNuHHTC8H-CMwjoJnKNLFioBaMQoOxLHvMMdt4SrtM_yrTFGDHZWZg0zTIz68xC5NWsok5xny3NBjnoHjSEu48xkeco9a" />
+                        </div>
+                        <div class="space-y-2">
+                            <span class="text-4xl font-black text-[#E63946]/20">03</span>
+                            <h4 class="font-headline-md text-white uppercase text-label-bold">Shoulder Shield</h4>
+                            <p class="text-zinc-400">Tuck your chin behind your punching shoulder. Every offense must
+                                contain its own defense. Keep the non-punching hand glued to your cheek.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Practice & Mistakes: Split Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Practice Drills -->
+                <section class="bg-zinc-900 border border-zinc-800 rounded-lg p-8">
+                    <div class="flex items-center gap-3 mb-8">
+                        <span class="material-symbols-outlined text-[#E63946]">sports_martial_arts</span>
+                        <h3 class="font-headline-md text-white uppercase text-label-bold">Bag Exercises</h3>
+                    </div>
+                    <ul class="space-y-4">
+                        <li
+                            class="flex items-center justify-between p-4 bg-[#2D2D2D] rounded border-l-4 border-[#E63946]">
+                            <div>
+                                <p class="text-white font-bold uppercase">The Double Jab</p>
+                                <p class="text-zinc-500 text-sm">Focus on reset speed</p>
+                            </div>
+                            <span class="text-zinc-400 font-mono">3 Rounds</span>
+                        </li>
+                        <li
+                            class="flex items-center justify-between p-4 bg-[#2D2D2D] rounded border-l-4 border-[#E63946]">
+                            <div>
+                                <p class="text-white font-bold uppercase">1-2 Combination</p>
+                                <p class="text-zinc-500 text-sm">Jab followed by Power Cross</p>
+                            </div>
+                            <span class="text-zinc-400 font-mono">5 Rounds</span>
+                        </li>
+                        <li
+                            class="flex items-center justify-between p-4 bg-[#2D2D2D] rounded border-l-4 border-[#E63946]">
+                            <div>
+                                <p class="text-white font-bold uppercase">Moving Jab</p>
+                                <p class="text-zinc-500 text-sm">Circle left while jabbing</p>
+                            </div>
+                            <span class="text-zinc-400 font-mono">2 Rounds</span>
+                        </li>
+                    </ul>
+                </section>
+                <!-- Common Mistakes -->
+                <section class="bg-zinc-900 border border-zinc-800 rounded-lg p-8">
+                    <div class="flex items-center gap-3 mb-8">
+                        <span class="material-symbols-outlined text-error">cancel</span>
+                        <h3 class="font-headline-md text-white uppercase text-label-bold">Common Mistakes</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="p-4 bg-error-container/10 border border-error/20 rounded-lg flex gap-4">
+                            <span class="material-symbols-outlined text-error flex-shrink-0">report</span>
+                            <div>
+                                <p class="text-white font-bold uppercase">Elbows Flaring Out</p>
+                                <p class="text-zinc-400 text-sm">"Chicken wings" telegraph your punch and leave your
+                                    ribs exposed. Keep your elbows tucked until the very last second.</p>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-error-container/10 border border-error/20 rounded-lg flex gap-4">
+                            <span class="material-symbols-outlined text-error flex-shrink-0">report</span>
+                            <div>
+                                <p class="text-white font-bold uppercase">Dropping the Lead Hand</p>
+                                <p class="text-zinc-400 text-sm">Commonly happens when throwing the cross. Your lead
+                                    hand must stay up to protect from counter-hooks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <!-- CTA Floating Bar Replacement (Static at bottom for layout flow) -->
+            <div class="pt-8 flex justify-center">
+                <button
+                    class="bg-[#E63946] text-white font-headline-md font-black uppercase px-12 py-5 rounded-lg shadow-[0_10px_40px_rgba(230,57,70,0.3)] active:scale-95 transition-all duration-200 flex items-center gap-4">
+                    Start Training <span class="material-symbols-outlined"
+                        style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+            </div>
+        </main>
+        <!-- Bottom Navigation Bar -->
+        <footer
+            class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 bg-[#1A1A1A] border-t border-zinc-800 backdrop-blur-md bg-opacity-95 shadow-2xl">
+            <a class="flex flex-col items-center justify-center text-zinc-500 hover:text-zinc-200" href="#">
+                <span class="material-symbols-outlined">dashboard</span>
+                <a href="./analysics.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">DASHBOARD</span>
+                </a>
+            </a>
+            <a class="flex flex-col items-center justify-center text-[#E63946] scale-110" href="#">
+                <span class="material-symbols-outlined"
+                    style="font-variation-settings: 'FILL' 1;">sports_martial_arts</span>
+                    <a href="./dashboard.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">TRAINING</span>
+                </a>
+            </a>
+            <a class="flex flex-col items-center justify-center text-zinc-500 hover:text-zinc-200" href="#">
+                <span class="material-symbols-outlined">calendar_month</span>
+                <a href="./training.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">WEEKLY</span>
+                </a>
+            </a>
+            <a class="flex flex-col items-center justify-center text-zinc-500 hover:text-zinc-200" href="#">
+                <span class="material-symbols-outlined">videocam</span>
+                <a href="./weekly.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">ANALYSIS</span>
+                </a>
+            </a>
+        </footer>
+    </body>
+
+    </html>
+
+
+
+
+
+
+
+</body>
+
+</html>

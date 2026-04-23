@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+
+    <html class="dark" lang="en">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Elite Boxing - Video Analysis</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap"
+            rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet" />
+        <script id="tailwind-config">
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "primary-fixed-dim": "#ffb3b1",
+                            "on-surface-variant": "#e4bebc",
+                            "tertiary-container": "#909191",
+                            "on-secondary-fixed-variant": "#474746",
+                            "surface-container": "#1f2020",
+                            "on-error-container": "#ffdad6",
+                            "on-tertiary-fixed-variant": "#454747",
+                            "surface-bright": "#393939",
+                            "outline": "#ab8987",
+                            "on-secondary-fixed": "#1c1b1b",
+                            "on-tertiary": "#2f3131",
+                            "error": "#ffb4ab",
+                            "tertiary-fixed-dim": "#c6c6c7",
+                            "tertiary": "#c6c6c7",
+                            "on-primary-fixed-variant": "#92001c",
+                            "background": "#131313",
+                            "primary": "#ffb3b1",
+                            "secondary": "#c8c6c5",
+                            "primary-container": "#ff535b",
+                            "surface": "#131313",
+                            "surface-dim": "#131313",
+                            "surface-container-low": "#1b1c1c",
+                            "tertiary-fixed": "#e2e2e2",
+                            "on-primary-container": "#5b000e",
+                            "on-background": "#e4e2e1",
+                            "on-primary-fixed": "#410007",
+                            "secondary-fixed-dim": "#c8c6c5",
+                            "surface-container-high": "#2a2a2a",
+                            "inverse-primary": "#bb152c",
+                            "on-primary": "#680011",
+                            "surface-variant": "#353535",
+                            "secondary-container": "#474746",
+                            "inverse-on-surface": "#303030",
+                            "surface-container-lowest": "#0e0e0e",
+                            "primary-fixed": "#ffdad8",
+                            "outline-variant": "#5b403f",
+                            "on-surface": "#e4e2e1",
+                            "on-error": "#690005",
+                            "inverse-surface": "#e4e2e1",
+                            "surface-container-highest": "#353535",
+                            "on-secondary-container": "#b7b5b4",
+                            "on-tertiary-container": "#282a2a",
+                            "error-container": "#93000a",
+                            "on-tertiary-fixed": "#1a1c1c",
+                            "surface-tint": "#ffb3b1",
+                            "on-secondary": "#313030",
+                            "secondary-fixed": "#e5e2e1"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "unit": "8px",
+                            "gutter": "24px",
+                            "container-max": "1200px",
+                            "margin": "32px"
+                        },
+                        "fontFamily": {
+                            "headline-md": ["Lexend"],
+                            "headline-xl": ["Lexend"],
+                            "body-lg": ["Inter"],
+                            "headline-lg": ["Lexend"],
+                            "body-md": ["Inter"],
+                            "label-bold": ["Lexend"]
+                        },
+                        "fontSize": {
+                            "headline-md": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                            "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "headline-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                            "label-bold": ["14px", { "lineHeight": "1.2", "fontWeight": "600" }]
+                        }
+                    },
+                },
+            }
+        </script>
+        <style>
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar {
+                width: 4px;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-track {
+                background: #1A1A1A;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-thumb {
+                background: #E63946;
+                border-radius: 10px;
+            }
+
+            .grit-overlay {
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+                opacity: 0.05;
+                pointer-events: none;
+            }
+        </style>
+        <style>
+            body {
+                min-height: max(884px, 100dvh);
+            }
+        </style>
+    </head>
+
+    <body
+        class="bg-background text-on-background font-body-md min-h-screen pb-24 selection:bg-primary-container selection:text-on-primary-container">
+        <!-- Top App Bar -->
+        <header
+            class="bg-[#1A1A1A] dark:bg-zinc-950 text-[#E63946] flex justify-between items-center w-full px-4 h-16 sticky top-0 z-50 border-b border-zinc-800">
+            <div class="flex items-center gap-4">
+                <span
+                    class="material-symbols-outlined text-zinc-400 cursor-pointer active:scale-95 duration-200">menu</span>
+                <h1 class="font-['Lexend'] font-black uppercase tracking-tighter text-xl italic text-[#E63946]">ELITE
+                    BOXING</h1>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-zinc-400">notifications</span>
+                <div class="w-8 h-8 rounded-full overflow-hidden border border-[#E63946]">
+                    <img class="w-full h-full object-cover"
+                        data-alt="close up of professional boxer face with sweat dripping and intense focused gaze in dramatic lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkGaXySoj7nL9YXu1bbRxBAm0HtwLTVCCr_jh7lnxKwJje_xEsRjKLOo03ueAy9djTthwQL56DPHKM3HrswbOJ72WKUNqptd3NSHv0pNTiIlqdh3E_MlBsOTUhjRsBhFSlY0r4A7uZe90w4QyL25jH7qg6R3R0Is1mJPikU6xhVeEs4-FzARKNCPzhgwwGhXivpbgHMNj4W2GDi2O6eKbYpgqZOla_G-5dB7TijOHOqPuKBZ7LzsK3DKNyhHjK85nrJq-4U3HBq5q0" />
+                </div>
+            </div>
+        </header>
+        <main class="max-w-[1200px] mx-auto p-4 md:p-8 space-y-8">
+            <!-- Video Player Section -->
+            <section class="relative group">
+                <div
+                    class="aspect-video w-full bg-zinc-900 rounded-xl overflow-hidden shadow-2xl relative border border-zinc-800">
+                    <img class="w-full h-full object-cover opacity-80"
+                        data-alt="professional boxer in boxing ring throwing a powerful straight jab toward the camera with high contrast cinematic lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ8Y2TDT8IXXtzmOMAEIIpDvRwU-loFMbn7SZ-A9y6fzuGETOpZqsOGstBc-j4xv9BsdSghSm5bh9JStUPF6hCH-kjN458H8Kyhj37tI_3SE2nHVW6Ac1-JjtYUo4_nlcYzMoNLsYLk9ZMFROL78kdQ5FdMwfZ5N1DPv_povKeV27TggzaBZ2F8bbpFeUCbXXVngtejYL1tGeSOdUycFCDfVHVIH4SSXbc2_bcMEK9jSfdOZtt5PUJ3xZPORYOWfE3FfEoP98_t6g2" />
+                    <div class="grit-overlay absolute inset-0"></div>
+                    <!-- Video Controls Overlay -->
+                    <div
+                        class="absolute inset-0 flex flex-col justify-between p-6 bg-gradient-to-t from-black/80 via-transparent to-black/40">
+                        <div class="flex justify-between items-start">
+                            <div class="bg-black/60 backdrop-blur-md px-3 py-1 rounded border border-white/10">
+                                <p class="font-headline-md text-white text-sm uppercase tracking-widest">Technique: Pro
+                                    Lead Jab</p>
+                            </div>
+                            <div class="flex gap-2">
+                                <span
+                                    class="bg-[#E63946] text-white text-[10px] px-2 py-0.5 font-bold rounded uppercase">Analysis
+                                    Active</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center gap-4">
+                            <button
+                                class="w-16 h-16 bg-[#E63946] text-white rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform duration-150">
+                                <span class="material-symbols-outlined text-4xl"
+                                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                            </button>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="w-full h-1 bg-zinc-700 rounded-full overflow-hidden relative">
+                                <div class="absolute left-0 top-0 h-full w-[65%] bg-[#E63946]"></div>
+                                <div
+                                    class="absolute left-[65%] top-1/2 -translate-y-1/2 w-3 h-3 bg-white rounded-full shadow-lg border-2 border-[#E63946]">
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center text-zinc-400 font-label-bold text-xs">
+                                <span>01:24 / 02:45</span>
+                                <div class="flex gap-4">
+                                    <span
+                                        class="material-symbols-outlined text-sm cursor-pointer hover:text-white">slow_motion_video</span>
+                                    <span
+                                        class="material-symbols-outlined text-sm cursor-pointer hover:text-white">branding_watermark</span>
+                                    <span
+                                        class="material-symbols-outlined text-sm cursor-pointer hover:text-white">fullscreen</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Bento Grid Analysis Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                <!-- Coach's Tactical Commentary -->
+                <div class="md:col-span-7 space-y-6">
+                    <div
+                        class="bg-surface-container-high rounded-xl p-6 relative overflow-hidden border border-zinc-800">
+                        <div class="grit-overlay absolute inset-0"></div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-14 h-14 rounded-full overflow-hidden border-2 border-[#E63946] flex-shrink-0">
+                                <img class="w-full h-full object-cover"
+                                    data-alt="grizzled older boxing coach with intense eyes and grey beard in a dark gym environment"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEHie7ZANbBHmEJToVePZ0JtotQzCydY-GzLZsPfqjP0F2ocpsqXxVDPQv7G-CHO4Xs7Oi4KF4xpD0KapPpj5YckZspeNFmG94PDMQnK96AlvBhLs5PmCq9q1-B5fn-oUznT8wFiOJq-cfrEmxoVpP9zWh09NpSn8MjO4E9AOwy5N3GrAeZPGRY-xy-PrzrVbrnfVQNT374k5R5DVnTSXpXbigOqjgfhHzrJTvlpxdY03bK6Eyef2x2Jd4P4dGIbbTzH6FnAMzf2mw" />
+                            </div>
+                            <div class="space-y-3 relative">
+                                <div
+                                    class="bg-zinc-800 p-4 rounded-2xl rounded-tl-none relative border border-zinc-700">
+                                    <p class="text-on-surface font-body-md italic leading-relaxed">
+                                        "Watch the elbow flare at 0:18. You're broadcasting the shot. Keep that elbow
+                                        tucked until the point of impact. Your power comes from the pivot, not the
+                                        shoulder swing. Snap it back twice as fast as you throw it."
+                                    </p>
+                                </div>
+                                <div class="flex gap-4">
+                                    <span class="text-[#E63946] font-label-bold text-xs uppercase tracking-widest">COACH
+                                        RICKY</span>
+                                    <span class="text-zinc-500 font-label-bold text-xs uppercase">Tactical Lead</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Technical Breakdown Chips -->
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary-container/20 border border-primary-container/30 text-[#E63946] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Elbow
+                            Alignment</span>
+                        <span
+                            class="bg-primary-container/20 border border-primary-container/30 text-[#E63946] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Hip
+                            Rotation</span>
+                        <span
+                            class="bg-primary-container/20 border border-primary-container/30 text-[#E63946] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Retraction
+                            Speed</span>
+                        <span
+                            class="bg-primary-container/20 border border-primary-container/30 text-[#E63946] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Chin
+                            Protection</span>
+                    </div>
+                </div>
+                <!-- Common Mistakes Checklist -->
+                <div
+                    class="md:col-span-5 bg-surface-container-highest rounded-xl p-6 border border-zinc-800 flex flex-col">
+                    <h3
+                        class="font-headline-md text-xl text-white uppercase tracking-tighter mb-6 border-l-4 border-[#E63946] pl-4">
+                        Common Mistakes</h3>
+                    <div class="space-y-4 custom-scrollbar overflow-y-auto max-h-64 pr-2">
+                        <div
+                            class="flex items-center justify-between p-3 bg-zinc-900/50 rounded-lg border border-zinc-800">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-[#E63946]"
+                                    style="font-variation-settings: 'FILL' 1;">error</span>
+                                <span class="font-label-bold text-zinc-300 text-sm">Flaring the Elbow Out</span>
+                            </div>
+                            <span class="text-[10px] font-black text-zinc-600 uppercase">Watch Again</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between p-3 bg-zinc-900/50 rounded-lg border border-zinc-800">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-zinc-600">check_circle</span>
+                                <span class="font-label-bold text-zinc-500 text-sm line-through">Dropping the Lead
+                                    Hand</span>
+                            </div>
+                            <span class="text-[10px] font-black text-emerald-500 uppercase">Corrected</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between p-3 bg-zinc-900/50 rounded-lg border border-zinc-800">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-[#E63946]"
+                                    style="font-variation-settings: 'FILL' 1;">error</span>
+                                <span class="font-label-bold text-zinc-300 text-sm">Over-extending Balance</span>
+                            </div>
+                            <span class="text-[10px] font-black text-zinc-600 uppercase">Watch Again</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between p-3 bg-zinc-900/50 rounded-lg border border-zinc-800">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-[#E63946]"
+                                    style="font-variation-settings: 'FILL' 1;">error</span>
+                                <span class="font-label-bold text-zinc-300 text-sm">Poor Wrist Alignment</span>
+                            </div>
+                            <span class="text-[10px] font-black text-zinc-600 uppercase">Watch Again</span>
+                        </div>
+                    </div>
+                    <button
+                        class="mt-auto w-full bg-[#E63946] text-white font-['Lexend'] font-bold uppercase py-3 rounded shadow-lg active:scale-95 transition-all duration-200 mt-6 tracking-widest">
+                        RECORD NEW SESSION
+                    </button>
+                </div>
+            </div>
+            <!-- Progress Tracking -->
+            <section class="bg-surface-container rounded-xl p-8 border border-zinc-800">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                    <div class="space-y-2">
+                        <h4 class="text-zinc-500 font-label-bold text-xs uppercase tracking-[0.2em]">Efficiency Rating
+                        </h4>
+                        <div class="flex items-baseline gap-2">
+                            <span class="font-headline-xl text-white text-5xl">78<span
+                                    class="text-[#E63946] text-3xl">%</span></span>
+                            <span class="text-emerald-500 text-sm font-bold flex items-center gap-1">
+                                <span class="material-symbols-outlined text-sm">trending_up</span> +4.2%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex-1 max-w-md space-y-4">
+                        <div class="flex justify-between text-xs font-label-bold uppercase text-zinc-400">
+                            <span>Technique Level</span>
+                            <span>Level 4 / 10</span>
+                        </div>
+                        <div class="h-2 w-full bg-zinc-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-[#E63946] w-[40%]"
+                                style="box-shadow: 0 0 10px rgba(230, 57, 70, 0.5);"></div>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-900 border border-zinc-800 p-4 rounded-lg flex items-center gap-4">
+                        <div class="w-10 h-10 rounded bg-[#E63946]/10 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-[#E63946]">speed</span>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-zinc-500 uppercase font-black">Hand Speed</p>
+                            <p class="font-headline-md text-lg text-white">0.24s</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Bottom Navigation Bar -->
+        <nav
+            class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 bg-[#1A1A1A] bg-opacity-95 backdrop-blur-md border-t border-zinc-800 shadow-2xl">
+            <div
+                class="flex flex-col items-center justify-center text-zinc-500 hover:text-zinc-200 transition-transform duration-150 active:scale-90 cursor-pointer">
+                <span class="material-symbols-outlined">dashboard</span>
+                <a href="./dashboard.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">DASHBOARD</span>
+                </a>
+            </div>
+            <div
+                class="flex flex-col items-center justify-center text-zinc-500 hover:text-zinc-200 transition-transform duration-150 active:scale-90 cursor-pointer">
+                <span class="material-symbols-outlined">sports_martial_arts</span>
+                <a href="./training.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">TRAINING</span>
+                </a>
+            </div>
+            <div
+                class="flex flex-col items-center justify-center text-zinc-500 hover:text-zinc-200 transition-transform duration-150 active:scale-90 cursor-pointer">
+                <span class="material-symbols-outlined">calendar_month</span>
+                <a href="./weekly.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">WEEKLY</span>
+                </a>
+            </div>
+            <!-- Active State -->
+            <div class="flex flex-col items-center justify-center text-[#E63946] scale-110 cursor-pointer">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">videocam</span>
+                <a href="./analysics.html">
+                <span class="font-['Lexend'] text-[10px] font-bold uppercase mt-1">ANALYSIS</span>
+                </a>
+            </div>
+        </nav>
+    </body>
+
+    </html>
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
